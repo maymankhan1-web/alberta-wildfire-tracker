@@ -1,18 +1,8 @@
 {
- "updated": "2026-11-29T02:01:56+00:00",
+ "updated": "2026-11-29T10:18:14+00:00",
  "source": "CWFIS, Natural Resources Canada",
- "count": 8,
+ "count": 7,
  "hotspots": [
-  {
-   "lat": 57.96405,
-   "lon": -117.65833,
-   "rep_date": "2026-11-28T09:32:00Z",
-   "sensor": "VIIRS-I",
-   "satellite": "NOAA-20",
-   "frp": 8.21,
-   "fwi": 0,
-   "hfi": 0
-  },
   {
    "lat": 51.57223,
    "lon": -114.85214,
@@ -20,8 +10,8 @@
    "sensor": "VIIRS-I",
    "satellite": "NOAA-20",
    "frp": 2.46,
-   "fwi": 13,
-   "hfi": 1954
+   "fwi": 0,
+   "hfi": 0
   },
   {
    "lat": 52.22096,
@@ -30,8 +20,8 @@
    "sensor": "VIIRS-I",
    "satellite": "NOAA-20",
    "frp": 2.61,
-   "fwi": 10.4,
-   "hfi": 898
+   "fwi": 0,
+   "hfi": 0
   },
   {
    "lat": 51.69954,
@@ -44,26 +34,6 @@
    "hfi": 670
   },
   {
-   "lat": 52.22384,
-   "lon": -113.64047,
-   "rep_date": "2026-11-28T20:06:00Z",
-   "sensor": "VIIRS-I",
-   "satellite": "NOAA-21",
-   "frp": 3.22,
-   "fwi": 10.4,
-   "hfi": 898
-  },
-  {
-   "lat": 52.08889,
-   "lon": -113.27493,
-   "rep_date": "2026-11-28T20:06:00Z",
-   "sensor": "VIIRS-I",
-   "satellite": "NOAA-21",
-   "frp": 2,
-   "fwi": 8.8,
-   "hfi": 738
-  },
-  {
    "lat": 51.69975,
    "lon": -113.49606,
    "rep_date": "2026-11-28T20:06:00Z",
@@ -72,6 +42,26 @@
    "frp": 6.07,
    "fwi": 8.24,
    "hfi": 670
+  },
+  {
+   "lat": 52.22384,
+   "lon": -113.64047,
+   "rep_date": "2026-11-28T20:06:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 3.22,
+   "fwi": 0,
+   "hfi": 0
+  },
+  {
+   "lat": 52.08889,
+   "lon": -113.27493,
+   "rep_date": "2026-11-28T20:06:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 2,
+   "fwi": 0,
+   "hfi": 0
   },
   {
    "lat": 51.69961,
