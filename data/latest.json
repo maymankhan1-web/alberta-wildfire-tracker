@@ -1,17 +1,407 @@
 {
- "updated": "2026-11-30T11:30:06+00:00",
+ "updated": "2026-12-01T01:54:26+00:00",
  "source": "CWFIS, Natural Resources Canada",
- "count": 1,
+ "count": 40,
  "hotspots": [
   {
-   "lat": 54.56903,
-   "lon": -115.51928,
-   "rep_date": "2026-11-29T11:38:00Z",
+   "lat": 56.83319,
+   "lon": -117.72395,
+   "rep_date": "2026-11-30T08:56:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 5.49,
+   "fwi": 3.6106656,
+   "hfi": 632
+  },
+  {
+   "lat": 57.22779,
+   "lon": -117.30581,
+   "rep_date": "2026-11-30T08:56:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 4.48,
+   "fwi": 3.6106656,
+   "hfi": 1605
+  },
+  {
+   "lat": 57.23395,
+   "lon": -117.3057,
+   "rep_date": "2026-11-30T08:56:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 10.55,
+   "fwi": 3.6106656,
+   "hfi": 1641
+  },
+  {
+   "lat": 57.23295,
+   "lon": -117.31138,
+   "rep_date": "2026-11-30T08:56:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 11.26,
+   "fwi": 3.6106656,
+   "hfi": 523
+  },
+  {
+   "lat": 56.82941,
+   "lon": -117.71613,
+   "rep_date": "2026-11-30T09:38:00Z",
    "sensor": "VIIRS-I",
    "satellite": "NOAA-21",
-   "frp": 2.64,
+   "frp": 5.8,
    "fwi": 3.6106656,
-   "hfi": 460
+   "hfi": 452
+  },
+  {
+   "lat": 56.83021,
+   "lon": -117.72466,
+   "rep_date": "2026-11-30T09:38:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 6.93,
+   "fwi": 3.6106656,
+   "hfi": 291
+  },
+  {
+   "lat": 54.66278,
+   "lon": -113.96492,
+   "rep_date": "2026-11-30T09:38:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 1.51,
+   "fwi": 0.04,
+   "hfi": 0
+  },
+  {
+   "lat": 57.22874,
+   "lon": -117.29839,
+   "rep_date": "2026-11-30T09:38:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 11.99,
+   "fwi": 3.6106656,
+   "hfi": 138
+  },
+  {
+   "lat": 57.22956,
+   "lon": -117.3069,
+   "rep_date": "2026-11-30T09:38:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 8,
+   "fwi": 3.6106656,
+   "hfi": 284
+  },
+  {
+   "lat": 57.23333,
+   "lon": -117.30569,
+   "rep_date": "2026-11-30T09:38:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 5.58,
+   "fwi": 3.6106656,
+   "hfi": 290
+  },
+  {
+   "lat": 57.23251,
+   "lon": -117.29713,
+   "rep_date": "2026-11-30T09:38:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 11.12,
+   "fwi": 3.6106656,
+   "hfi": 640
+  },
+  {
+   "lat": 56.50046,
+   "lon": -117.86395,
+   "rep_date": "2026-11-30T09:38:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 4.36,
+   "fwi": 3.6106656,
+   "hfi": 557
+  },
+  {
+   "lat": 57.23283,
+   "lon": -117.29906,
+   "rep_date": "2026-11-30T10:36:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 12.99,
+   "fwi": 3.6106656,
+   "hfi": 640
+  },
+  {
+   "lat": 56.83244,
+   "lon": -117.72324,
+   "rep_date": "2026-11-30T10:36:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 5.71,
+   "fwi": 3.6106656,
+   "hfi": 632
+  },
+  {
+   "lat": 56.50316,
+   "lon": -117.86307,
+   "rep_date": "2026-11-30T10:36:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 2.39,
+   "fwi": 3.6106656,
+   "hfi": 1719
+  },
+  {
+   "lat": 57.22951,
+   "lon": -117.30132,
+   "rep_date": "2026-11-30T10:36:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 12.99,
+   "fwi": 3.6106656,
+   "hfi": 139
+  },
+  {
+   "lat": 57.2342,
+   "lon": -117.30586,
+   "rep_date": "2026-11-30T10:36:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 8.7,
+   "fwi": 3.6106656,
+   "hfi": 1641
+  },
+  {
+   "lat": 56.82913,
+   "lon": -117.72549,
+   "rep_date": "2026-11-30T10:36:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 5.71,
+   "fwi": 3.6106656,
+   "hfi": 291
+  },
+  {
+   "lat": 56.33577,
+   "lon": -117.78259,
+   "rep_date": "2026-11-30T10:36:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 1.27,
+   "fwi": 3.6106656,
+   "hfi": 124
+  },
+  {
+   "lat": 57.22983,
+   "lon": -117.30431,
+   "rep_date": "2026-11-30T11:17:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 8.39,
+   "fwi": 3.6106656,
+   "hfi": 139
+  },
+  {
+   "lat": 56.82599,
+   "lon": -117.72247,
+   "rep_date": "2026-11-30T11:17:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 4.07,
+   "fwi": 3.6106656,
+   "hfi": 140
+  },
+  {
+   "lat": 57.22812,
+   "lon": -117.29905,
+   "rep_date": "2026-11-30T11:17:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 8.39,
+   "fwi": 3.6106656,
+   "hfi": 138
+  },
+  {
+   "lat": 57.23431,
+   "lon": -117.29919,
+   "rep_date": "2026-11-30T11:17:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 8.39,
+   "fwi": 3.6106656,
+   "hfi": 640
+  },
+  {
+   "lat": 53.45793,
+   "lon": -114.9455,
+   "rep_date": "2026-11-30T18:47:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 5.16,
+   "fwi": 2.9,
+   "hfi": 238
+  },
+  {
+   "lat": 54.66381,
+   "lon": -113.96542,
+   "rep_date": "2026-11-30T19:27:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 4.1,
+   "fwi": 2.9,
+   "hfi": 374
+  },
+  {
+   "lat": 53.46025,
+   "lon": -114.948,
+   "rep_date": "2026-11-30T19:27:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 6.63,
+   "fwi": 2.9,
+   "hfi": 236
+  },
+  {
+   "lat": 54.02637,
+   "lon": -114.45495,
+   "rep_date": "2026-11-30T19:27:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 7.94,
+   "fwi": 2.9,
+   "hfi": 498
+  },
+  {
+   "lat": 56.13894,
+   "lon": -119.62937,
+   "rep_date": "2026-11-30T20:25:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 2,
+   "fwi": 3.6106656,
+   "hfi": 1706
+  },
+  {
+   "lat": 56.12594,
+   "lon": -119.62177,
+   "rep_date": "2026-11-30T20:25:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 21.62,
+   "fwi": 3.6106656,
+   "hfi": 140
+  },
+  {
+   "lat": 54.34811,
+   "lon": -113.39463,
+   "rep_date": "2026-11-30T20:25:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 1.13,
+   "fwi": 2.9,
+   "hfi": 553
+  },
+  {
+   "lat": 54.83926,
+   "lon": -118.95553,
+   "rep_date": "2026-11-30T20:25:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 9.26,
+   "fwi": 3.6106656,
+   "hfi": 142
+  },
+  {
+   "lat": 54.0244,
+   "lon": -114.45879,
+   "rep_date": "2026-11-30T20:25:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 2.96,
+   "fwi": 2.9,
+   "hfi": 498
+  },
+  {
+   "lat": 56.12919,
+   "lon": -119.62367,
+   "rep_date": "2026-11-30T20:25:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 26.47,
+   "fwi": 3.6106656,
+   "hfi": 142
+  },
+  {
+   "lat": 55.28643,
+   "lon": -116.73698,
+   "rep_date": "2026-11-30T20:25:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 23.38,
+   "fwi": 3.6106656,
+   "hfi": 124
+  },
+  {
+   "lat": 55.28549,
+   "lon": -116.74289,
+   "rep_date": "2026-11-30T20:25:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 23.38,
+   "fwi": 3.6106656,
+   "hfi": 137
+  },
+  {
+   "lat": 55.28227,
+   "lon": -116.74131,
+   "rep_date": "2026-11-30T20:25:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 23.38,
+   "fwi": 3.6106656,
+   "hfi": 138
+  },
+  {
+   "lat": 56.13992,
+   "lon": -119.64378,
+   "rep_date": "2026-11-30T20:25:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 15.91,
+   "fwi": 3.6106656,
+   "hfi": 142
+  },
+  {
+   "lat": 56.13667,
+   "lon": -119.64188,
+   "rep_date": "2026-11-30T20:25:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-20",
+   "frp": 6.53,
+   "fwi": 3.6106656,
+   "hfi": 143
+  },
+  {
+   "lat": 54.66475,
+   "lon": -113.96358,
+   "rep_date": "2026-11-30T21:10:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 5.48,
+   "fwi": 2.9,
+   "hfi": 374
+  },
+  {
+   "lat": 54.80967,
+   "lon": -117.32313,
+   "rep_date": "2026-11-30T21:10:00Z",
+   "sensor": "VIIRS-I",
+   "satellite": "NOAA-21",
+   "frp": 3.5,
+   "fwi": 3.6106656,
+   "hfi": 1943
   }
  ]
 }
